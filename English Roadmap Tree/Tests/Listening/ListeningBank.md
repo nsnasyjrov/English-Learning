@@ -35,6 +35,8 @@
 
 | 25.11.2026 | Writing home — Episode 02 | B1 | https://learnenglish.britishcouncil.org/free-resources/general/audio-series/writing-home/episode-02 | assigned; not yet completed |
 
+| 02.12.2026 | A weather forecast | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/weather-forecast | assigned; 35 min planned; completion and actual focus time pending |
+
 ## Maintenance rule
 
 When a new listening material is assigned or completed, add it here with the date, title, working level and source URL. If the original lesson does not contain a source, restore it from the textual content only when the identification is reliable; otherwise write `source not recorded` instead of guessing.
