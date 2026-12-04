@@ -33,7 +33,7 @@
 
 | 25.11.2026 | An introduction to a lecture | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/introduction-lecture | two listens and official tasks completed; custom questions 3/6 and 5.75/9 (different question sets, partial credit); Preparation 4/6 visible, Task 1 6/6 (user report), Task 2 6/8; official listening tasks 12/14. Missed perception vs external events and lecture outline; user reported losing focus at researcher’s unfamiliar name. Transcript review pending. |
 
-| 25.11.2026 | Writing home — Episode 02 | B1 | https://learnenglish.britishcouncil.org/free-resources/general/audio-series/writing-home/episode-02 | assigned; not yet completed |
+| 25.11.2026 | Writing home — Episode 02 | B1 | https://learnenglish.britishcouncil.org/free-resources/general/audio-series/writing-home/episode-02 | assigned 25.11; completed 02.12.2026 per user's confirmation on 04.12.2026; scores and duration not recorded |
 
 | 02.12.2026 | A weather forecast | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/weather-forecast | assigned; 35 min planned; completion and actual focus time pending |
 
