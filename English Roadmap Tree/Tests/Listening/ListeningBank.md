@@ -17,7 +17,7 @@
 | 18.09.2026 | A team meeting about diversity | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/team-meeting-about-diversity | completed; Task 1 5/6, Task 2 3/3 |
 | 22.09.2026 | An interview about listening skills | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/interview-about-listening-skills | assigned 22.09; completed 26.09; Task 1 4/6, Task 2 4/6 |
 
-| 06.10.2026 | Work–life balance | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/work-life-balance | assigned; not completed |
+| 06.10.2026 | Work–life balance | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/work-life-balance | completed per user's confirmation on 04.12.2026; actual completion date, scores and duration not recorded |
 
 | 13.10.2026 (assigned) | Chatting about a series | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/chatting-about-series | completed per user's confirmation on 11.11.2026; actual completion date and results not recorded; do not assign as new |
 | Date unknown (user confirmed 11.11.2026) | Arriving late to class | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/arriving-late-class | previously listened a couple of months earlier; avoid assigning as new |
