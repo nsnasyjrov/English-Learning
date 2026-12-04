@@ -22,7 +22,7 @@
 | unknown | A travel guide | B1 | https://learnenglish.britishcouncil.org/free-resources/reading/b1/travel-guide | familiar material confirmed 28.11.2026; user unsure whether reading or listening; avoid assigning as new |
 | 28.11.2026 | Peru Finds 3,000 Spiders in Travellers' Socks | B1 | https://readinlevels.com/peru-seizes-3000-tarantulas-hidden-in-travellers-socks/b1 | completed 28.11.2026; comprehension 5/5 (100%), confirmed by supplied PDF |
 
-| 04.12.2026 | The Martian: a book review | B1 | https://learnenglish.britishcouncil.org/free-resources/reading/b1/martian-book-review | assigned; completion and scores pending |
+| 04.12.2026 | The Martian: a book review | B1 | https://learnenglish.britishcouncil.org/free-resources/reading/b1/martian-book-review | reading and official tasks completed in the 04.12 evening session (continued after midnight); Preparation 10/12; self-estimated first reading 70–80%; custom gist 4.75/6 without text, details 5.5/6 with text allowed; Task 1 3/5 (swapped gaps 2 and 3), Task 2 6/6; official tasks 9/11, including Preparation 19/23; vocabulary review and independent summary not confirmed; actual duration not recorded; do not assign as new |
 
 ## Maintenance rule
 
