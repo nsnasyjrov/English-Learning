@@ -22,6 +22,8 @@
 | unknown | A travel guide | B1 | https://learnenglish.britishcouncil.org/free-resources/reading/b1/travel-guide | familiar material confirmed 28.11.2026; user unsure whether reading or listening; avoid assigning as new |
 | 28.11.2026 | Peru Finds 3,000 Spiders in Travellers' Socks | B1 | https://readinlevels.com/peru-seizes-3000-tarantulas-hidden-in-travellers-socks/b1 | completed 28.11.2026; comprehension 5/5 (100%), confirmed by supplied PDF |
 
+| 04.12.2026 | The Martian: a book review | B1 | https://learnenglish.britishcouncil.org/free-resources/reading/b1/martian-book-review | assigned; completion and scores pending |
+
 ## Maintenance rule
 
 When a new reading material is assigned or completed, add it here with the date, title, working level and source URL. If the original lesson does not contain a source, restore it from the textual content only when the identification is reliable; otherwise write `source not recorded` instead of guessing.
