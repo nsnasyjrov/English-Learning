@@ -35,7 +35,10 @@
 
 | 25.11.2026 | Writing home — Episode 02 | B1 | https://learnenglish.britishcouncil.org/free-resources/general/audio-series/writing-home/episode-02 | assigned 25.11; completed 02.12.2026 per user's confirmation on 04.12.2026; scores and duration not recorded |
 
-| 02.12.2026 | A weather forecast | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/weather-forecast | assigned; 35 min planned; completion and actual focus time pending |
+| 02.12.2026 | A weather forecast | B1 | https://learnenglish.britishcouncil.org/free-resources/listening/b1/weather-forecast | attempted 04.12.2026; deferred by learner until stronger listening skills; specialist weather vocabulary and real-time sentence processing difficult; not completed; actual duration not recorded |
+
+| 04.12.2026 | Big City Small World — S1E1: Meeting friends | B1 | https://learnenglish.britishcouncil.org/free-resources/general/audio-series/bcsw/s1/episode-01-meeting-friends | listening and official tasks completed; Preparation 6/6; custom gist 3.5/5, details 5.25/7, inference 0/1; Task 1 8/8, Task 2 4/6, Task 3 5/5, Task 4 6/8; official comprehension 12/14, controlled grammar 11/13; official tasks followed partial answer discussion; independent retelling not recorded |
+| 04.12.2026 | ELLLO #1533 — Music Genres | B1 (working level) | https://www.elllo.org/english/1501/1533-Adriana-Music.htm | listening completed; first-pass self-estimate 50–55%, custom gist 4/6 initially, 4.75/6 after supplementary answers and feedback; second-pass details 7/9 (some answers discussed beforehand); official quiz 5/5 after discussion, vocabulary quiz 2/5; initial chunk practice completed after explanation, further practice skipped by learner; full transcript review and retelling not confirmed |
 
 ## Maintenance rule
 
